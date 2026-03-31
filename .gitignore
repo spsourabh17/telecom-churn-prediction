@@ -1,5 +1,17 @@
+# Python
 __pycache__/
-.venv/
-.env
 *.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Raw data (ignore heavy files)
+data/raw/
+
+# Optional: ignore large files
+*.csv~
+*.log
+
+# System files
 .DS_Store
